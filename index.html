@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Silent Bloom — Poetry & Quiet Thoughts</title>
+<meta name="description" content="Silent Bloom — a quiet corner for poetry, reflections, and words that were never meant to be loud.">
+<style>
+:root{
+  --bg:#0d0d0f; --panel:#151518; --text:#f1ede5; --muted:#aaa49b;
+  --line:#2b2a2d; --accent:#d9c9aa;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+  margin:0;background:var(--bg);color:var(--text);
+  font-family:Georgia,"Times New Roman",serif;line-height:1.7;
+}
+a{color:inherit;text-decoration:none}
+nav{
+  position:fixed;top:0;left:0;right:0;z-index:10;
+  display:flex;justify-content:space-between;align-items:center;
+  padding:18px 7%;background:rgba(13,13,15,.82);backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(255,255,255,.06)
+}
+.logo{font-size:1.05rem;letter-spacing:.14em;text-transform:uppercase}
+.navlinks{display:flex;gap:26px;font-family:Arial,sans-serif;font-size:.78rem;letter-spacing:.08em;text-transform:uppercase}
+.navlinks a{color:var(--muted)} .navlinks a:hover{color:var(--text)}
+.hero{
+  min-height:100vh;display:grid;place-items:center;text-align:center;
+  padding:110px 7% 70px;position:relative;overflow:hidden;
+}
+.hero:before,.hero:after{
+  content:"";position:absolute;border:1px solid rgba(217,201,170,.12);
+  border-radius:50%;width:420px;height:420px;
+}
+.hero:before{top:-180px;right:-120px}.hero:after{bottom:-250px;left:-160px}
+.kicker{font-family:Arial,sans-serif;font-size:.72rem;letter-spacing:.3em;text-transform:uppercase;color:var(--accent)}
+h1{font-size:clamp(4rem,12vw,9rem);font-weight:400;line-height:.9;margin:25px 0}
+.tagline{max-width:600px;margin:auto;color:var(--muted);font-size:1.1rem;font-style:italic}
+.button{
+  display:inline-block;margin-top:35px;padding:12px 23px;border:1px solid var(--line);
+  font-family:Arial,sans-serif;font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;
+  transition:.2s
+}.button:hover{background:var(--text);color:var(--bg)}
+section{max-width:1050px;margin:auto;padding:95px 7%}
+.section-label{font-family:Arial,sans-serif;color:var(--accent);font-size:.7rem;letter-spacing:.2em;text-transform:uppercase}
+h2{font-size:clamp(2rem,5vw,3.6rem);font-weight:400;margin:12px 0 45px}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}
+.card{
+  background:var(--panel);border:1px solid var(--line);padding:30px;
+  min-height:230px;transition:transform .25s,border-color .25s;
+}
+.card:hover{transform:translateY(-4px);border-color:#555}
+.card span{font-family:Arial,sans-serif;font-size:.68rem;letter-spacing:.13em;text-transform:uppercase;color:var(--accent)}
+.card h3{font-size:1.65rem;font-weight:400;margin:14px 0 8px}
+.card p{color:var(--muted);margin:0}
+.poem{
+  border-top:1px solid var(--line);padding:28px 0;
+}
+.poem h3{font-size:1.55rem;font-weight:400;margin:0 0 10px}
+.poem p{white-space:pre-line;color:#d0cbc3;max-width:720px;margin:0}
+.about{
+  display:grid;grid-template-columns:1fr 1.5fr;gap:60px;align-items:start
+}
+.about p{color:var(--muted);font-size:1.02rem}
+.quote{
+  margin:30px 0;padding:25px;border-left:2px solid var(--accent);
+  font-size:1.35rem;font-style:italic;color:#ddd5c7
+}
+footer{
+  text-align:center;border-top:1px solid var(--line);padding:45px 7%;
+  color:#777;font-family:Arial,sans-serif;font-size:.72rem;letter-spacing:.1em;text-transform:uppercase
+}
+@media(max-width:700px){
+  nav{padding:15px 5%}.navlinks{gap:12px;font-size:.62rem}
+  .grid,.about{grid-template-columns:1fr}
+  section{padding:70px 6%}.hero{padding-left:6%;padding-right:6%}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#home">Silent Bloom</a>
+  <div class="navlinks">
+    <a href="#poems">Poems</a>
+    <a href="#about">About</a>
+    <a href="#works">Works</a>
+  </div>
+</nav>
+
+<main>
+<section class="hero" id="home">
+  <div>
+    <div class="kicker">Poetry · Reflection · Becoming</div>
+    <h1>Silent<br>Bloom</h1>
+    <p class="tagline">A quiet corner of the internet for words that were never meant to be loud.</p>
+    <a class="button" href="#poems">Enter the pages</a>
+  </div>
+</section>
+
+<section id="poems">
+  <div class="section-label">01 — Poetry</div>
+  <h2>Words, softly spoken.</h2>
+  <div class="grid">
+    <article class="card">
+      <span>Life</span>
+      <h3>The Things We Become</h3>
+      <p>Somewhere between who we were and who we are, a quieter version of us learns how to stay.</p>
+    </article>
+    <article class="card">
+      <span>Midnight Thoughts</span>
+      <h3>11:17 PM</h3>
+      <p>When the world goes quiet, the thoughts we avoided during the day finally find their voice.</p>
+    </article>
+    <article class="card">
+      <span>Growing</span>
+      <h3>Not Lost</h3>
+      <p>Maybe being unsure is not the opposite of knowing. Maybe it is the beginning of finding out.</p>
+    </article>
+    <article class="card">
+      <span>Society</span>
+      <h3>More Than A Label</h3>
+      <p>We are people before we are expectations, roles, opinions, or names given to us by others.</p>
+    </article>
+  </div>
+</section>
+
+<section id="works">
+  <div class="section-label">02 — Selected Works</div>
+  <h2>A few pages from the notebook.</h2>
+
+  <div class="poem">
+    <h3>Morning With A Beautiful Voice</h3>
+    <p>
+Morning arrived with a beautiful voice,
+calling my name
+while I was still lost in my dreams.
+
+Dreams that led me
+to the world I always wanted to have.
+
+Then suddenly, the phone rang,
+and I was getting ready for a trip—
+a trip that was meant to be more than a journey.
+    </p>
+  </div>
+
+  <div class="poem">
+    <h3>What Remains</h3>
+    <p>
+Some words leave quietly.
+Some stay behind,
+not as wounds,
+but as questions.
+
+And perhaps growing up
+is simply learning
+which questions deserve an answer.
+    </p>
+  </div>
+
+  <div class="poem">
+    <h3>For The Person I Am Becoming</h3>
+    <p>
+I do not need to have it all figured out.
+I only need to keep walking,
+keep learning,
+and leave a little more light
+where I once found none.
+    </p>
+  </div>
+</section>
+
+<section id="about">
+  <div>
+    <div class="section-label">03 — The Writer</div>
+    <h2>About Silent Bloom</h2>
+  </div>
+  <div>
+    <p>
+      Silent Bloom is a personal space for poetry, thoughts, questions,
+      and the small observations that often disappear in the noise of everyday life.
+    </p>
+    <p>
+      These pages are not about having all the answers. They are about asking better
+      questions, noticing what we feel, and growing one honest word at a time.
+    </p>
+    <div class="quote">“Some feelings become easier to understand once they become words.”</div>
+  </div>
+</section>
+</main>
+
+<footer>
+  © 2026 Silent Bloom · Written quietly, felt deeply.
+</footer>
+</body>
+</html>
